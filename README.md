@@ -78,7 +78,7 @@ That's it! Your portfolio website is ready to explore.
 
 I'm always open to connecting, collaborating, and exploring new opportunities.
 
-- **Email:** [Your Email Address]
+- **Email:** deepshikha2374@gmail.com
 - **GitHub:** [Deepshikha-001](https://github.com/Deepshikha-001)
 - **Location:** Gaya, Bihar, India
 
